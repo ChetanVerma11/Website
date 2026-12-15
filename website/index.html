@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chetan.dev | Web Development Portfolio</title>
+  <meta name="description" content="Portfolio of Chetan Verma, a web development intern building clean, responsive websites with HTML, CSS and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#about" class="logo">Chetan<span>.dev</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch colour theme">🌙 Dark</button>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <div class="avatar" role="img" aria-label="Initials CV">CV</div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>Hello! I am <strong>Chetan Verma</strong>, a web development intern who enjoys turning ideas into clean, responsive websites. I am learning HTML, CSS and JavaScript and building small projects to practise.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Flexbox &amp; Grid</li>
+        <li>JavaScript (Basics)</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsive Design</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-img weather" role="img" aria-label="Weather App preview"><span>Weather App</span></div>
+          <div class="card-body">
+            <h3>Weather App</h3>
+            <p>Shows the current temperature and forecast for any city.</p>
+            <a href="#" class="btn">View Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img tasks" role="img" aria-label="Task Manager preview"><span>Task Manager</span></div>
+          <div class="card-body">
+            <h3>Task Manager</h3>
+            <p>A simple to-do list to add, complete and delete daily tasks.</p>
+            <a href="#" class="btn">View Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img recipe" role="img" aria-label="Recipe Finder preview"><span>Recipe Finder</span></div>
+          <div class="card-body">
+            <h3>Recipe Finder</h3>
+            <p>Search recipes by ingredient and view step-by-step instructions.</p>
+            <a href="#" class="btn">View Project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="email-error">
+        <span id="email-error" class="error-msg" role="alert"></span>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write your message here"></textarea>
+
+        <p id="form-success" class="success-msg" hidden>Thank you! Your message looks good.</p>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Chetan Verma. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
